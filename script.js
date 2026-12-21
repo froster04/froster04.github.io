@@ -1,10 +1,13 @@
-/* ─── Live clock (Nepal Time, UTC+5:45) ─── */
+/* ─── Live clock (Nepal Time, Asia/Kathmandu) ─── */
+const clockFmt = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Asia/Kathmandu",
+  hour: "2-digit",
+  minute: "2-digit",
+  second: "2-digit",
+  hourCycle: "h23",
+});
 function updateClock() {
-  const now = new Date();
-  const npt = new Date(now.getTime() + (5 * 60 + 45) * 60000 - now.getTimezoneOffset() * 60000);
-  const t = [npt.getHours(), npt.getMinutes(), npt.getSeconds()]
-    .map((n) => String(n).padStart(2, "0"))
-    .join(":");
+  const t = clockFmt.format(new Date());
   document.getElementById("clock").textContent = t;
   const c2 = document.getElementById("clock2");
   if (c2) c2.textContent = t;
