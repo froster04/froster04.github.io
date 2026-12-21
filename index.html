@@ -3,329 +3,254 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Avinash Shrestha — Graphic Designer crafting bold typography, striking layouts, and memorable print work." />
   <title>Avinash Shrestha — Graphic Designer</title>
+  <meta name="description" content="Avinash Shrestha is a graphic designer in Kathmandu, Nepal specializing in packaging, print production and brand identity. 5+ years at Innovative Printers Pvt. Ltd." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✳️</text></svg>" />
 </head>
 <body>
 
-  <!-- ===== Navigation ===== -->
-  <header class="site-header" id="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a href="#hero" class="nav__logo" aria-label="Home">
-        <span class="nav__logo-mark">AS</span>
-        <span class="nav__logo-text">avinash.shrestha</span>
-      </a>
-
-      <ul class="nav__links" id="nav-links">
-        <li><a href="#about" class="nav__link">About</a></li>
-        <li><a href="#skills" class="nav__link">Skills</a></li>
-        <li><a href="#projects" class="nav__link">Projects</a></li>
-        <li><a href="#contact" class="nav__link">Contact</a></li>
-        <li><a href="#contact" class="btn btn--small nav__cta">Hire Me</a></li>
-      </ul>
-
-      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-        <span class="nav__toggle-bar"></span>
-        <span class="nav__toggle-bar"></span>
-        <span class="nav__toggle-bar"></span>
-      </button>
+  <!-- ══════════ NAV ══════════ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo">AS<span class="nav__logo-dot">●</span>26</a>
+    <nav class="nav__links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav__cta">Contact me <span>↗</span></a>
     </nav>
   </header>
 
-  <main>
-    <!-- ===== Hero ===== -->
-    <section class="hero" id="hero">
-      <div class="hero__glow" aria-hidden="true"></div>
-      <div class="container hero__inner">
-        <div class="hero__content reveal">
-          <p class="hero__eyebrow">👋 Hello, I'm</p>
-          <h1 class="hero__title">Avinash Shrestha</h1>
-          <h2 class="hero__subtitle">
-            I craft <span class="typed" id="typed" aria-live="polite"></span><span class="typed__cursor" aria-hidden="true">|</span>
-          </h2>
-          <p class="hero__intro">
-            Graphic designer with 5+ years of experience shaping ideas into bold
-            typography, striking layouts, and print work people remember. Based in
-            Austin, TX — available worldwide.
-          </p>
-          <div class="hero__actions">
-            <a href="#projects" class="btn btn--primary">View My Work</a>
-            <a href="#contact" class="btn btn--ghost">Get In Touch</a>
-          </div>
-          <ul class="hero__stats">
-            <li><strong>30+</strong><span>Projects shipped</span></li>
-            <li><strong>5 yrs</strong><span>Experience</span></li>
-            <li><strong>12</strong><span>Happy clients</span></li>
-          </ul>
-        </div>
+  <main id="top">
 
-        <div class="hero__visual reveal reveal--delay">
-          <div class="profile" role="img" aria-label="Profile photo of Avinash Shrestha (placeholder)">
-            <div class="profile__avatar">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
-                <circle cx="12" cy="8.5" r="4" />
-                <path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6" stroke-linecap="round" />
-              </svg>
-            </div>
-            <span class="profile__badge">Available for work</span>
-          </div>
+    <!-- ══════════ HERO ══════════ -->
+    <section class="hero">
+      <div class="hero__canvas-lines" aria-hidden="true"></div>
+
+      <div class="hero__corner hero__corner--tl" aria-hidden="true"></div>
+      <div class="hero__corner hero__corner--br" aria-hidden="true"></div>
+
+      <p class="hero__mono reveal">— my name is</p>
+
+      <h1 class="hero__name reveal">
+        <span class="hero__name-line">Avinash</span>
+        <span class="hero__name-line hero__name-line--accent">Shrestha<span class="hero__asterisk">✳</span></span>
+      </h1>
+
+      <div class="hero__meta reveal">
+        <div class="hero__meta-block">
+          <p class="hero__mono hero__mono--dim">currently at</p>
+          <p class="hero__meta-val">Innovative Printers Pvt. Ltd.</p>
+        </div>
+        <div class="hero__meta-block">
+          <p class="hero__mono hero__mono--dim">experience</p>
+          <p class="hero__meta-val">5+ years, print &amp; brand</p>
+        </div>
+        <div class="hero__meta-block">
+          <p class="hero__mono hero__mono--dim">based in</p>
+          <p class="hero__meta-val">Kathmandu, Nepal 🇳🇵</p>
+        </div>
+        <div class="hero__meta-block">
+          <p class="hero__mono hero__mono--dim">local time</p>
+          <p class="hero__meta-val"><span id="clock">--:--:--</span> NPT</p>
         </div>
       </div>
-      <a href="#about" class="hero__scroll" aria-label="Scroll to About section">
-        <span></span>
-      </a>
-    </section>
 
-    <!-- ===== About ===== -->
-    <section class="section" id="about">
-      <div class="container">
-        <h2 class="section__title reveal"><span class="section__number">01.</span> About Me</h2>
-        <div class="about">
-          <div class="about__text reveal">
-            <p>
-              I'm a graphic designer who loves the tactile side of the craft — from the first
-              pencil sketch to the finished piece fresh off the press. I specialize in
-              print-first design: <strong>typography-driven layouts</strong>, editorial
-              systems, and packaging that feels as good as it looks.
-            </p>
-            <p>
-              Over the last five years I've worked with small businesses, festivals, and
-              publishers, handling everything from concept and type selection to prepress and
-              press checks. I care a lot about color management, paper stocks, and the details
-              that only show up when ink hits paper.
-            </p>
-            <p>
-              When I'm not at my desk, you'll find me hunting for vintage type specimens,
-              exploring letterpress studios, or browsing print shops for interesting paper.
-            </p>
-          </div>
-          <aside class="about__facts reveal reveal--delay" aria-label="Quick facts">
-            <ul class="facts">
-              <li><span class="facts__label">Location</span><span class="facts__value">Austin, TX 🇺🇸</span></li>
-              <li><span class="facts__label">Experience</span><span class="facts__value">5+ years</span></li>
-              <li><span class="facts__label">Current focus</span><span class="facts__value">Typography &amp; Print</span></li>
-              <li><span class="facts__label">Education</span><span class="facts__value">B.F.A. Graphic Design</span></li>
-              <li><span class="facts__label">Fun fact</span><span class="facts__value">I name my side projects after coffee ☕</span></li>
-            </ul>
-          </aside>
-        </div>
+      <div class="hero__statement reveal">
+        <span class="badge badge--live"><span class="badge__dot"></span> Available for freelance projects</span>
+        <h2>I design print &amp; packaging<br />that people <em>actually hold.</em></h2>
+        <a href="#contact" class="btn btn--primary">Let's talk <span>→</span></a>
       </div>
     </section>
 
-    <!-- ===== Skills ===== -->
-    <section class="section section--alt" id="skills">
-      <div class="container">
-        <h2 class="section__title reveal"><span class="section__number">02.</span> Skills</h2>
-        <p class="section__subtitle reveal">The craft and tools I use to bring ideas to press.</p>
+    <!-- ══════════ MARQUEE ══════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Packaging Design ✳ Print Production ✳ Brand Identity ✳ Book Covers ✳ Dielines ✳ Prepress ✳offset &amp; Digital ✳ </span>
+        <span>Packaging Design ✳ Print Production ✳ Brand Identity ✳ Book Covers ✳ Dielines ✳ Prepress ✳ Offset &amp; Digital ✳ </span>
+      </div>
+    </div>
 
-        <div class="skills-grid">
-          <div class="skill-group reveal">
-            <h3 class="skill-group__title">Design Craft</h3>
-            <ul class="badges" aria-label="Design skills">
-              <li class="badge"><span class="badge__dot" style="--dot:#f59e0b"></span>Typography</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#8b5cf6"></span>Layout &amp; Grid</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#ec4899"></span>Brand Identity</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#14b8a6"></span>Art Direction</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#f97316"></span>Iconography</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#06b6d4"></span>Color Theory</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#84cc16"></span>Packaging</li>
-            </ul>
-          </div>
+    <!-- ══════════ WORK ══════════ -->
+    <section class="work" id="work">
+      <div class="section-head reveal">
+        <p class="section-head__mono">explore my work ↓</p>
+        <h2 class="section-head__title">Featured works</h2>
+        <p class="section-head__sub">A showcase of what happens when curiosity drives the process — real jobs, real presses, real ink.</p>
+      </div>
 
-          <div class="skill-group reveal">
-            <h3 class="skill-group__title">Adobe Suite</h3>
-            <ul class="badges" aria-label="Adobe software skills">
-              <li class="badge"><span class="badge__dot" style="--dot:#ff9a00"></span>Illustrator</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#fd3f92"></span>InDesign</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#31a8ff"></span>Photoshop</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#9999ff"></span>After Effects</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#b30b0b"></span>Acrobat</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#31a8ff"></span>Lightroom</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#ff61f6"></span>Figma</li>
-            </ul>
-          </div>
+      <div class="work__list">
 
-          <div class="skill-group reveal">
-            <h3 class="skill-group__title">Print &amp; Production</h3>
-            <ul class="badges" aria-label="Print production skills">
-              <li class="badge"><span class="badge__dot" style="--dot:#22c55e"></span>Prepress</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#0ea5e9"></span>CMYK &amp; Color Mgmt</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#64748b"></span>Offset Printing</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#a16207"></span>Letterpress</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#e11d48"></span>Foils &amp; Embossing</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#d6d3d1"></span>Paper Stocks</li>
-              <li class="badge"><span class="badge__dot" style="--dot:#7c3aed"></span>Die-Cutting</li>
-            </ul>
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="assets/projects/valley-coffee.jpg" alt="Valley Coffee packaging design with stupa skyline illustration" loading="lazy" />
+            <span class="project__index">01</span>
           </div>
-        </div>
+          <div class="project__body">
+            <p class="project__meta"><span>Mar 2026</span><span>Packaging · Identity</span></p>
+            <h3 class="project__title">Valley Coffee — Roast &amp; Pack Identity</h3>
+            <p class="project__desc">A stupa-skyline illustration system across bags and boxes — giving a Kathmandu roaster a shelf presence that tastes like the valley.</p>
+            <span class="project__link">View project ↗</span>
+          </div>
+        </article>
+
+        <article class="project project--flip reveal">
+          <div class="project__media">
+            <img src="assets/projects/siddarth-box.jpg" alt="Siddhartha Vilasa handmade soap box dieline in emerald green" loading="lazy" />
+            <span class="project__index">02</span>
+          </div>
+          <div class="project__body">
+            <p class="project__meta"><span>Nov 2025</span><span>Packaging · Dieline</span></p>
+            <h3 class="project__title">Siddhartha Vilasa — Handmade Soap Box</h3>
+            <p class="project__desc">Emerald-green die-cut architecture for a handmade soap line — engineered flat, folded into something you want to keep.</p>
+            <span class="project__link">View project ↗</span>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="assets/projects/metamorphosis.jpg" alt="The Metamorphosis book cover with gold line-art beetle on indigo" loading="lazy" />
+            <span class="project__index">03</span>
+          </div>
+          <div class="project__body">
+            <p class="project__meta"><span>Jul 2025</span><span>Editorial · Cover</span></p>
+            <h3 class="project__title">The Metamorphosis — Book Cover</h3>
+            <p class="project__desc">Gold line-art beetle on deep indigo. Kafka, but make it foil-stamped and collectible.</p>
+            <span class="project__link">View project ↗</span>
+          </div>
+        </article>
+
+        <article class="project project--flip reveal">
+          <div class="project__media">
+            <img src="assets/projects/ninos-brochure.jpg" alt="Ninos pre-school brochure interior spread with school building photo" loading="lazy" />
+            <span class="project__index">04</span>
+          </div>
+          <div class="project__body">
+            <p class="project__meta"><span>Feb 2025</span><span>Print · Brochure</span></p>
+            <h3 class="project__title">Ninos Pre-School — Admission Brochure</h3>
+            <p class="project__desc">A warm, parent-proof admission brochure — playful layouts, serious info hierarchy, zero confusion at the front desk.</p>
+            <span class="project__link">View project ↗</span>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="assets/projects/gwm-booklet.jpg" alt="GWM vehicle warranty booklet contents and appendix spread" loading="lazy" />
+            <span class="project__index">05</span>
+          </div>
+          <div class="project__body">
+            <p class="project__meta"><span>Oct 2024</span><span>Corporate · Booklet</span></p>
+            <h3 class="project__title">GWM — Vehicle Warranty Booklet</h3>
+            <p class="project__desc">Turning legal paperwork into a booklet owners actually read — clean grids, clear clauses, brand-consistent to the last page.</p>
+            <span class="project__link">View project ↗</span>
+          </div>
+        </article>
+
+        <article class="project project--flip reveal">
+          <div class="project__media">
+            <img src="assets/projects/aloft-tag.jpg" alt="Aloft Hotels checked-checked luggage tag artwork with dieline" loading="lazy" />
+            <span class="project__index">06</span>
+          </div>
+          <div class="project__body">
+            <p class="project__meta"><span>Jun 2024</span><span>Hospitality · Product</span></p>
+            <h3 class="project__title">Aloft Hotels — Checked-Checked Tag</h3>
+            <p class="project__desc">Checked-and-checked luggage tag artwork with production-ready dieline — brand personality that survives the baggage carousel.</p>
+            <span class="project__link">View project ↗</span>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="assets/projects/chandbagh-cert.jpg" alt="Chandbagh School sports week award certificate design" loading="lazy" />
+            <span class="project__index">07</span>
+          </div>
+          <div class="project__body">
+            <p class="project__meta"><span>Mar 2024</span><span>Print · Awards</span></p>
+            <h3 class="project__title">Chandbagh School — Sports Week Awards</h3>
+            <p class="project__desc">Certificate designs for Sports Week — the small print that makes a kid's biggest day feel official.</p>
+            <span class="project__link">View project ↗</span>
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <!-- ===== Projects ===== -->
-    <section class="section" id="projects">
-      <div class="container">
-        <h2 class="section__title reveal"><span class="section__number">03.</span> Projects</h2>
-        <p class="section__subtitle reveal">A few things that came off the press recently.</p>
-
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="card reveal">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 400 240" class="card__art">
-                <defs>
-                  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#6366f1" /><stop offset="100%" stop-color="#22d3ee" />
-                  </linearGradient>
-                </defs>
-                <rect width="400" height="240" fill="url(#g1)" />
-                <rect x="40" y="50" width="180" height="14" rx="7" fill="rgba(255,255,255,.85)" />
-                <rect x="40" y="78" width="120" height="14" rx="7" fill="rgba(255,255,255,.5)" />
-                <rect x="40" y="120" width="320" height="70" rx="10" fill="rgba(255,255,255,.15)" />
-                <circle cx="330" cy="60" r="22" fill="rgba(255,255,255,.3)" />
-              </svg>
-            </div>
-            <div class="card__body">
-              <p class="card__meta">Packaging · Illustrator · Offset</p>
-              <h3 class="card__title">Ember &amp; Oak — Roastery Packaging</h3>
-              <p class="card__desc">
-                A complete packaging system for a specialty coffee roaster: bag architecture,
-                label typography, and a warm earthy palette. Printed with matte lamination and
-                spot gloss on uncoated stock.
-              </p>
-              <ul class="card__tags">
-                <li>Packaging</li><li>Typography</li><li>Prepress</li>
-              </ul>
-              <div class="card__links">
-                <a href="#" class="card__link" aria-label="Ember and Oak case study">↗ Case Study</a>
-                <a href="#" class="card__link" aria-label="Ember and Oak on Behance">Behance</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="card reveal reveal--delay-1">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 400 240" class="card__art">
-                <defs>
-                  <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#f43f5e" /><stop offset="100%" stop-color="#f97316" />
-                  </linearGradient>
-                </defs>
-                <rect width="400" height="240" fill="url(#g2)" />
-                <circle cx="90" cy="90" r="40" fill="rgba(255,255,255,.25)" />
-                <rect x="150" y="60" width="200" height="14" rx="7" fill="rgba(255,255,255,.85)" />
-                <rect x="150" y="88" width="150" height="14" rx="7" fill="rgba(255,255,255,.5)" />
-                <rect x="40" y="150" width="100" height="50" rx="10" fill="rgba(255,255,255,.2)" />
-                <rect x="150" y="150" width="100" height="50" rx="10" fill="rgba(255,255,255,.2)" />
-                <rect x="260" y="150" width="100" height="50" rx="10" fill="rgba(255,255,255,.2)" />
-              </svg>
-            </div>
-            <div class="card__body">
-              <p class="card__meta">Poster Series · Risograph · Illustration</p>
-              <h3 class="card__title">Wavelength — Festival Posters</h3>
-              <p class="card__desc">
-                A 12-piece risograph poster series for a music festival, built around a
-                hand-drawn typeface and a two-color fluorescent palette. Featured in a local
-                design annual.
-              </p>
-              <ul class="card__tags">
-                <li>Poster</li><li>Illustration</li><li>Risograph</li>
-              </ul>
-              <div class="card__links">
-                <a href="#" class="card__link" aria-label="Wavelength case study">↗ Case Study</a>
-                <a href="#" class="card__link" aria-label="Wavelength on Behance">Behance</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="card reveal reveal--delay-2">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 400 240" class="card__art">
-                <defs>
-                  <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#10b981" /><stop offset="100%" stop-color="#84cc16" />
-                  </linearGradient>
-                </defs>
-                <rect width="400" height="240" fill="url(#g3)" />
-                <polyline points="40,190 110,140 170,160 240,90 300,110 360,50" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-                <circle cx="240" cy="90" r="10" fill="#fff" />
-                <rect x="40" y="40" width="130" height="14" rx="7" fill="rgba(255,255,255,.7)" />
-              </svg>
-            </div>
-            <div class="card__body">
-              <p class="card__meta">Editorial · InDesign · Typography</p>
-              <h3 class="card__title">Field Notes — Cookbook Layout</h3>
-              <p class="card__desc">
-                A 240-page cookbook: custom grid system, recipe typography, and duotone
-                photography treatment. Delivered print-ready with full prepress checks and a
-                style guide for the in-house team.
-              </p>
-              <ul class="card__tags">
-                <li>Editorial</li><li>Layout</li><li>Print</li>
-              </ul>
-              <div class="card__links">
-                <a href="#" class="card__link" aria-label="Field Notes case study">↗ Case Study</a>
-                <a href="#" class="card__link" aria-label="Field Notes on Behance">Behance</a>
-              </div>
-            </div>
-          </article>
+    <!-- ══════════ ABOUT ══════════ -->
+    <section class="about" id="about">
+      <div class="about__grid">
+        <div class="about__text">
+          <p class="section-head__mono reveal">about me!</p>
+          <h2 class="about__title reveal">what's up <span class="wave">👋</span></h2>
+          <p class="about__bio reveal">I'm <strong>Avinash</strong> — a graphic designer in Kathmandu who gets excited about making complicated things simple. Over 5+ years at Innovative Printers, I've shipped packaging, editorial, corporate and hospitality work from first sketch to final press check. I like clean dielines, stubborn attention to bleed, and projects where the physical object is the point.</p>
+          <div class="about__facts reveal">
+            <div><span class="about__fact-num">5+</span><span class="about__fact-label">years experience</span></div>
+            <div><span class="about__fact-num">100+</span><span class="about__fact-label">projects shipped</span></div>
+            <div><span class="about__fact-num">∞</span><span class="about__fact-label">print files checked</span></div>
+          </div>
+        </div>
+        <div class="about__photo reveal">
+          <img src="assets/profile.png" alt="Portrait of Avinash Shrestha" />
+          <p class="about__photo-caption">fig. 01 — the designer, circa 2026</p>
         </div>
       </div>
     </section>
 
-    <!-- ===== Contact ===== -->
-    <section class="section section--alt" id="contact">
-      <div class="container contact">
-        <h2 class="section__title reveal"><span class="section__number">04.</span> Contact</h2>
-        <p class="section__subtitle reveal">
-          Have a project in mind or just want to say hi? My inbox is always open.
-        </p>
-
-        <a class="contact__email reveal" href="mailto:avinash.shrestha.dev@gmail.com">avinash.shrestha.dev@gmail.com</a>
-
-        <ul class="socials reveal" aria-label="Social media links">
-          <li>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C15.3 4.7 16.3 5 16.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.53v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.4V9h3.39v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.11 20.45H3.56V9h3.55v11.45z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social" aria-label="X / Twitter">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="social" aria-label="Dribbble">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm8 5.6a10.2 10.2 0 0 1 2.3 6.3c-.34-.07-3.7-.75-7.1-.65-.08-.17-.15-.35-.23-.53-.22-.51-.45-1-.68-1.47 3.77-1.54 5.5-3.75 5.71-3.65zM12 1.7c2.6 0 4.98.98 6.78 2.58-.17.24-1.73 2.31-5.37 3.69A41.4 41.4 0 0 0 10.4 2.1c.52-.13 1.06-.2 1.6-.2zM8.53 2.75a49.3 49.3 0 0 1 3.02 5.8c-4.26 1.13-8.01 1.12-8.42 1.11a10.3 10.3 0 0 1 5.4-6.91zM1.9 12v-.3c.4.01 4.77.06 9.94-1.38.28.54.54 1.09.78 1.64l-.38.11c-5.32 1.72-8.14 6.4-8.37 6.78A10.24 10.24 0 0 1 1.9 12zm10.1 10.3c-2.3 0-4.42-.78-6.11-2.1.18-.37 2.2-4.26 8.06-6.31l.07-.02a42.6 42.6 0 0 1 2.2 7.81 10.2 10.2 0 0 1-4.22.62zm5.9-1.6a44 44 0 0 0-2.1-7.6c3.22-.51 6.05.35 6.4.46a10.3 10.3 0 0 1-4.3 7.14z"/></svg>
-            </a>
-          </li>
+    <!-- ══════════ SKILLS ══════════ -->
+    <section class="skills" id="skills">
+      <div class="skills__col reveal">
+        <h3>01 — Design Craft</h3>
+        <ul>
+          <li>Packaging &amp; dieline engineering</li>
+          <li>Brand identity systems</li>
+          <li>Editorial &amp; booklet layout</li>
+          <li>Typography-driven design</li>
+        </ul>
+      </div>
+      <div class="skills__col reveal">
+        <h3>02 — Adobe Suite</h3>
+        <ul>
+          <li>Illustrator</li>
+          <li>Photoshop</li>
+          <li>InDesign</li>
+          <li>Premiere Pro</li>
+        </ul>
+      </div>
+      <div class="skills__col reveal">
+        <h3>03 — Print &amp; Production</h3>
+        <ul>
+          <li>Prepress &amp; imposition</li>
+          <li>Offset &amp; digital printing</li>
+          <li>Foil, emboss &amp; die-cutting</li>
+          <li>Press-side quality control</li>
         </ul>
       </div>
     </section>
+
+    <!-- ══════════ CONTACT ══════════ -->
+    <section class="contact" id="contact">
+      <p class="section-head__mono reveal">got a project? let's nudge it</p>
+      <h2 class="contact__title reveal">Let's make something<br /><span class="contact__accent">worth printing.</span></h2>
+      <div class="contact__actions reveal">
+        <a href="mailto:avinashstha04@gmail.com" class="btn btn--primary btn--big">avinashstha04@gmail.com <span>→</span></a>
+        <a href="https://instagram.com/avinashstha_04" target="_blank" rel="noopener" class="btn btn--ghost btn--big">@avinashstha_04 <span>↗</span></a>
+      </div>
+    </section>
+
   </main>
 
-  <!-- ===== Footer ===== -->
+  <!-- ══════════ FOOTER ══════════ -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <p>Designed &amp; built by Avinash Shrestha</p>
-      <p class="footer__note">© <span id="year"></span> · Made with vanilla HTML, CSS &amp; JS</p>
+    <p class="footer__big">Avinash Shrestha ✳ 2026</p>
+    <div class="footer__row">
+      <p>Kathmandu, Nepal</p>
+      <p><span id="clock2">--:--:--</span> NPT</p>
+      <a href="#top">back to top ↑</a>
     </div>
   </footer>
 
-  <!-- Back to top -->
-  <button class="to-top" id="to-top" aria-label="Back to top">↑</button>
-
-  <script src="js/main.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
